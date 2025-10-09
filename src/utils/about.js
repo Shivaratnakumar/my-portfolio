@@ -10,5 +10,6 @@ export const skills = [
 
 export const technologies = [
   'React', 'Next.js', 'TypeScript', 'Node.js', 'Python', 'PostgreSQL',
-  'MongoDB', 'Supabase', 'Tailwind CSS', 'Framer Motion', 'Git', 'Docker'
+  'MongoDB', 'Supabase', 'Tailwind CSS', 'Framer Motion', 'Git', 'Docker',
+  'Cursor AI', 'Claude', 'ChatGPT', 'Codex', 'Prompt Engineering'
 ];

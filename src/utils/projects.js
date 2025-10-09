@@ -66,6 +66,28 @@ export const sampleProjects = [
     live_url: 'https://your-analytics-demo.com',
     featured: true,
     category: 'Full Stack'
+  },
+  {
+    id: 7,
+    title: 'CET Mock Predictor',
+    description: 'An intelligent mock test platform for Common Entrance Test preparation with AI-powered performance analysis, personalized study recommendations, and detailed score predictions.',
+    image_url: 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=500&h=300&fit=crop',
+    tech_stack: ['React', 'Node.js', 'MongoDB', 'AI/ML', 'Chart.js', 'Express'],
+    github_url: 'https://github.com/yourusername/cet-mock-predictor',
+    live_url: 'https://your-cet-predictor-demo.com',
+    featured: true,
+    category: 'Web App'
+  },
+  {
+    id: 8,
+    title: 'Medicine Inventory System',
+    description: 'A comprehensive medicine inventory management system with real-time tracking, expiration alerts, supplier management, and automated reorder notifications.',
+    image_url: 'https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=500&h=300&fit=crop',
+    tech_stack: ['Angular', 'Spring Boot', 'PostgreSQL', 'Redis', 'JWT', 'Bootstrap'],
+    github_url: 'https://github.com/yourusername/medicine-inventory',
+    live_url: 'https://your-medicine-inventory-demo.com',
+    featured: true,
+    category: 'Full Stack'
   }
 ];
 

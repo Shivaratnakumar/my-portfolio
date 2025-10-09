@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Code, Database, Smartphone, Globe, Users, Zap } from 'lucide-react'
+import { Code, Database, Smartphone, Globe, Users, Zap, Brain, Bot } from 'lucide-react'
 
 const About = () => {
   const skills = [
@@ -9,13 +9,16 @@ const About = () => {
     { name: 'Backend Development (Node.js/Python/Java)', icon: Database, level: 85 },
     { name: 'Mobile Development', icon: Smartphone, level: 75 },
     { name: 'Web Design', icon: Globe, level: 80 },
+    { name: 'Prompt Engineering', icon: Brain, level: 88 },
+    { name: 'AI Tools & Integration', icon: Bot, level: 85 },
     { name: 'Team Collaboration', icon: Users, level: 95 },
     { name: 'Problem Solving', icon: Zap, level: 90 },
   ]
 
   const technologies = [
     'Angular','React', 'Next.js', 'TypeScript', 'Node.js', 'Python', 'Java', 'PostgreSQL',
-    'MongoDB', 'Supabase', 'Tailwind CSS', 'Framer Motion', 'Git', 'Docker'
+    'MongoDB', 'Supabase', 'Tailwind CSS', 'Framer Motion', 'Git', 'Docker',
+    'Cursor AI', 'Claude', 'ChatGPT', 'Codex', 'Prompt Engineering'
   ]
 
   return (
