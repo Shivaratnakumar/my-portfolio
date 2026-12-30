@@ -26,7 +26,7 @@ const Experience = () => {
       title: 'Senior Software Engineer',
       company: 'Benekiva',
       location: 'Remote, USA',
-      period: '2022 - Present',
+      period: '2022 - 2025',
       description: 'Led development of scalable web applications using modern technologies. Collaborated with cross-functional teams to deliver high-quality software solutions.',
       technologies: ['Angular', 'Node.js', 'TypeScript', 'MongoDB', 'AWS'],
       achievements: [
