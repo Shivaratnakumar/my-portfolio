@@ -5,20 +5,19 @@ import { Code, Database, Smartphone, Globe, Users, Zap, Brain, Bot } from 'lucid
 
 const About = () => {
   const skills = [
-    { name: 'Frontend Development (Angular/React)', icon: Code, level: 90 },
+    { name: 'Frontend Development (Angular)', icon: Code, level: 90 },
     { name: 'Backend Development (Node.js/Python/Java)', icon: Database, level: 85 },
-    { name: 'Mobile Development', icon: Smartphone, level: 75 },
-    { name: 'Web Design', icon: Globe, level: 80 },
-    { name: 'Prompt Engineering', icon: Brain, level: 88 },
+    { name: 'Web Design', icon: Globe, level: 90 },
+    { name: 'Prompt Engineering', icon: Brain, level: 90 },
     { name: 'AI Tools & Integration', icon: Bot, level: 85 },
     { name: 'Team Collaboration', icon: Users, level: 95 },
     { name: 'Problem Solving', icon: Zap, level: 90 },
   ]
 
   const technologies = [
-    'Angular','React', 'Next.js', 'TypeScript', 'Node.js', 'Python', 'Java', 'PostgreSQL',
-    'MongoDB', 'Supabase', 'Tailwind CSS', 'Framer Motion', 'Git', 'Docker',
-    'Cursor AI', 'Claude', 'ChatGPT', 'Codex', 'Prompt Engineering'
+    'Angular', 'Node.js', 'TypeScript', 'Python', 'PostgreSQL',
+    'MongoDB', 'Supabase', 'Tailwind CSS', 'Next.js',  'Java', 'Git', 'Docker',
+    'Cursor AI', 'Claude', 'ChatGPT', 'Codex', 'Prompt Engineering', 'AI Integration', 'RAG', 'AWS', 'Azure'
   ]
 
   return (
@@ -52,7 +51,7 @@ const About = () => {
             <h3 className="text-3xl font-bold mb-6 text-gray-800">My Story</h3>
             <div className="space-y-4 text-gray-600 leading-relaxed">
               <p>
-                I&apos;m a passionate full-stack developer with over 8 years of experience creating 
+                I&apos;m a passionate full-stack developer with over 9 years of experience creating 
                 digital solutions that make a difference. My journey began with curiosity about 
                 how websites work, and it has evolved into a deep love for crafting beautiful, 
                 functional applications.
@@ -63,8 +62,8 @@ const About = () => {
                 backend systems, I bring creativity and technical expertise to every project.
               </p>
               <p>
-                When I&apos;m not coding, you can find me exploring new technologies, contributing 
-                to open-source projects, or sharing knowledge with the developer community.
+                Currently, I&apos;m exploring the exciting world of AI and prompt engineering, integrating
+                intelligent solutions into my projects to enhance user experiences and streamline processes.
               </p>
             </div>
           </motion.div>

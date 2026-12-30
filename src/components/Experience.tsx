@@ -7,7 +7,23 @@ const Experience = () => {
   const experiences = [
     {
       id: 1,
-      title: 'Team Lead',
+      title: 'Senior developer',
+      company: 'Ness digital Engineering',
+      location: 'Bengaluru, India',
+      period: 'Dec 2025 - Dec 2026',
+      description: 'Led development of scalable web applications using modern technologies. Collaborated with cross-functional teams to deliver high-quality software solutions.',
+      technologies: ['Angular', 'Node.js', 'TypeScript', 'MongoDB', 'AWS'],
+      achievements: [
+        'Improved application performance by 30% through caching and query optimization',
+        'Improved cypress test coverage from 60% to 90% and reduced test execution time by 50%',
+        'Developed reusable Angular components and libraries, reducing development time for new features by 25%',
+        'Worked on microfrontend architecture, enabling independent deployment of features and reducing downtime during releases'
+      ],
+      companyUrl: '#'
+    },
+    {
+      id: 2,
+      title: 'Senior Software Engineer',
       company: 'Benekiva',
       location: 'Remote, USA',
       period: '2022 - Present',
@@ -21,7 +37,7 @@ const Experience = () => {
       companyUrl: '#'
     },
     {
-      id: 2,
+      id: 3,
       title: 'Senior Software Engineer',
       company: 'Accord Global Technologies and Solutions Pvt Ltd',
       location: 'Bengaluru, India',
